@@ -1,0 +1,33 @@
+label=target-ship-allowlist-off code-root=/home/ubuntu/.no-mistakes/worktrees/120c84612dfc/01M90D3NHPBCJ1ATT9M1CEY3ZE kind=ship launch-env-allowlist=off
+foreign main home (in tmux session env): /tmp/fm-lab.sZ1c07/main-home
+spawning home: /tmp/fm-lab.sZ1c07/secondmate-home ; expected worker home: /tmp/fm-lab.sZ1c07/secondmate-home
+tmux session env: FM_HOME=/tmp/fm-lab.sZ1c07/main-home
+--- fm-spawn output
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.sZ1c07/secondmate-home
+warning: /tmp/fm-lab.sZ1c07/secondmate-home/data/leak-ship-a1/launch-brief.md records no ship branch; defaulting to legacy branch fm/leak-ship-a1
+warning: /tmp/fm-lab.sZ1c07/secondmate-home/data/leak-ship-a1/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode local-only - confirm its definition of done matches
+notice: leak-ship-a1 ships mode=local-only while the standing posture for proj is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+spawned leak-ship-a1 harness=claude kind=ship mode=local-only yolo=off window=firstmate:fm-leak-ship-a1 worktree=/tmp/fm-lab.sZ1c07/treehouse/.treehouse/proj-b1c216/1/proj
+rc=0
+worker window firstmate:fm-leak-ship-a1 pane shell pid=2982477
+pane shell initial environ FM_HOME (inherited from tmux session): FM_HOME=/tmp/fm-lab.sZ1c07/main-home
+worker shell (where pre-launch exports land) pid=2982602 comm=bash
+    PID    PPID COMMAND
+2982477 2981732 bash
+2982512 2982477  \_ treehouse
+2982602 2982512      \_ bash
+2986110 2982602          \_ claude
+agent pid=2986110 FM_HOME seen by agent: FM_HOME=/tmp/fm-lab.sZ1c07/secondmate-home
+--- worker window pane (tail)
+  Syntax theme: Monokai Extended (ctrl+t to disable)
+ubuntu@vps-la:/tmp/fm-lab.sZ1c07/treehouse/.treehouse/proj-b1c216/1/proj$ ^C
+ubuntu@vps-la:/tmp/fm-lab.sZ1c07/treehouse/.treehouse/proj-b1c216/1/proj$ printf 'WORKER_PANE_FM_HOME=%s\n' "$FM_HOME"; /home/ubuntu/.no-mistakes/worktrees/120c84612dfc/01M90D3NHPBCJ1ATT9M1CEY3ZE/bin/
+fm-captain-hold.sh hold pane-probe --reason 'captain call from worker window' --title 'pane probe'; echo hold-rc=$?; tmux wait-for -S probed
+WORKER_PANE_FM_HOME=/tmp/fm-lab.sZ1c07/secondmate-home
+pane-probe
+hold-rc=0
+ubuntu@vps-la:/tmp/fm-lab.sZ1c07/treehouse/.treehouse/proj-b1c216/1/proj$
+--- backlog result
+pane-probe hold absent from /tmp/fm-lab.sZ1c07/main-home
+pane-probe hold FOUND in /tmp/fm-lab.sZ1c07/secondmate-home/data/backlog.md
+VERDICT: worker pane FM_HOME is its own home (PASS)

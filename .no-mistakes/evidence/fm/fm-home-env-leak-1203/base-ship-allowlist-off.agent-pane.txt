@@ -1,0 +1,50 @@
+treehouse get
+ubuntu@vps-la:/tmp/fm-lab.ExjvHu/proj$ treehouse get
+A new version of treehouse is available: v3.1.1 → v3.1.8
+Run "treehouse update" to update
+
+🌳 Setting up worktree...
+🌳 Entered worktree at /tmp/fm-lab.ExjvHu/treehouse/.treehouse/proj-4e2c2d/1/proj. Type 'exit' to return.
+ubuntu@vps-la:/tmp/fm-lab.ExjvHu/treehouse/.treehouse/proj-4e2c2d/1/proj$ cd -- '/tmp/fm-lab.ExjvHu/treehouse/.treehouse/proj-4e2c2d/1/proj'
+ubuntu@vps-la:/tmp/fm-lab.ExjvHu/treehouse/.treehouse/proj-4e2c2d/1/proj$ export GOTMPDIR=/tmp/fm-leak-ship-a1/gotmp
+ubuntu@vps-la:/tmp/fm-lab.ExjvHu/treehouse/.treehouse/proj-4e2c2d/1/proj$ export COMPACT_ADVISER_DISABLE=1
+ubuntu@vps-la:/tmp/fm-lab.ExjvHu/treehouse/.treehouse/proj-4e2c2d/1/proj$ export FM_TASK_ID=leak-ship-a1
+ubuntu@vps-la:/tmp/fm-lab.ExjvHu/treehouse/.treehouse/proj-4e2c2d/1/proj$ . '/tmp/fm-leak-ship-a1+6fcd0378f52dd365936a7e2bdad9e6dfd9a9051d84ae737b6926bc9376475278/launch.s1796384226.2992775.28114.sh'
+Welcome to Claude Code v2.1.336
+..........................................................
+
+     *                                       █████▓▓░
+                                 *         ███▓░     ░░
+            ░░░░░░                        ███▓░
+    ░░░   ░░░░░░░░░░                      ███▓░
+   ░░░░░░░░░░░░░░░░░░░    *                ██▓░░      ▓
+                                             ░▓▓███▓▓░
+ *                                 ░░░░
+                                 ░░░░░░░░
+                               ░░░░░░░░░░░░░░░░
+       █████████                                        *
+      ██▄█████▄██                        *
+       █████████      *
+.......█ █   █ █..........................................
+
+ Let's get started.
+
+ Choose the text style that looks best with your terminal
+ To change this later, run /theme
+
+ ❯ ✔ Auto (match terminal)
+     Dark mode
+     Light mode
+     Dark mode (colorblind-friendly)
+     Light mode (colorblind-friendly)
+     Dark mode (ANSI colors only)
+     Light mode (ANSI colors only)
+
+ ╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
+  1  function greet() {
+  2 -  console.log("Hello, World!");
+  2 +  console.log("Hello, Claude!");
+  3  }
+ ╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
+  Syntax theme: Monokai Extended (ctrl+t to disable)
+
