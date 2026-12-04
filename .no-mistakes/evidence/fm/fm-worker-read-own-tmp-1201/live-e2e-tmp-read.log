@@ -1,0 +1,1 @@
+ok - 2.1.332 (Claude Code): a Claude worker reads its own /tmp/fm-<id> and a post-launch PNG nested in it with no outside-read question or trust dialog, while delimited-prefix sibling task dirs /tmp/fm-<id>-2 and /tmp/<id>-2-verify still ask

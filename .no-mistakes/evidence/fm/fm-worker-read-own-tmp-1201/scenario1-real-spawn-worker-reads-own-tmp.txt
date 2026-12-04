@@ -1,0 +1,65 @@
+# spawn output
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.WFJAlV
+spawned tmpshot harness=claude kind=scout window=primary:fm-tmpshot worktree=/tmp/fm-lab.WFJAlV/treehouse/.treehouse/demo-07da20/1/demo
+
+# worktree .claude/settings.local.json .permissions (written by bin/fm-spawn.sh)
+{
+  "additionalDirectories": [
+    "/tmp/fm-tmpshot"
+  ]
+}
+
+# launch flags
+--permission-mode
+auto
+--add-dir
+'/tmp/fm-lab.WFJAlV/state/operational-inbox'
+--add-dir
+'/tmp/fm-lab.WFJAlV/state/tmpshot.inbox'
+--add-dir
+'/tmp/fm-lab.WFJAlV/data/tmpshot'
+--add-dir
+'/home/ubuntu/.no-mistakes/worktrees/120c84612dfc/01M90D4EMYS0W0QCFR5W7PKXF1/.agents/skills'
+
+# worker tool calls (transcript)
+{"name":"Bash","input":"cat '/tmp/fm-lab.WFJAlV/state/operational-inbox/1796383974-a8311be3aab75fdb.msg'"}
+{"name":"Bash","input":"mkdir -p /tmp/fm-tmpshot/acceptance && printf '%s' 'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUB"}
+{"name":"Bash","input":"find '/tmp/fm-lab.WFJAlV/state/tmpshot.inbox' -maxdepth 1 -name '*.msg' 2>/dev/null | sort -V"}
+{"name":"Read","input":"/tmp/fm-tmpshot/acceptance/screenshot.png"}
+{"name":"Read","input":"/tmp/fm-tmpshot/acceptance/notes.txt"}
+{"name":"Bash","input":"cat /home/ubuntu/.no-mistakes/worktrees/120c84612dfc/01M90D4EMYS0W0QCFR5W7PKXF1/.agents/skills/captain-hold-lifecycle/SK"}
+{"name":"Bash","input":"mkdir -p /tmp/fm-lab.WFJAlV/data/tmpshot && cat > /tmp/fm-lab.WFJAlV/data/tmpshot/report.md <<'EOF'\n# tmpshot — acceptan"}
+{"name":"Bash","input":"echo \"done [at=$(date +%s)]: notes.txt contained ACCEPT_NOTE_OK; screenshot.png viewable via Read; report at /tmp/fm-lab"}
+
+# tool results
+{"is_error":false,"content":"⁣FIRSTMATE_OP: v1 launch-brief: # Current worker role contract\nYou are a crewmate: an autonomous worker agent "}
+{"is_error":false,"content":"(Bash completed with no output)"}
+{"is_error":false,"content":"(Bash completed with no output)"}
+{"is_error":null,"content":"[{\"type\":\"image\",\"source\":{\"type\":\"base64\",\"data\":\"iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mN"}
+{"is_error":null,"content":"1\tACCEPT_NOTE_OK\n2\t"}
+{"is_error":false,"content":"---\nname: captain-hold-lifecycle\ndescription: >-\n  Load before treating an investigation, scout report, struct"}
+{"is_error":false,"content":"complete: tmpshot captain-call inventory reviewed\nexit=0"}
+{"is_error":false,"content":"done [at=1796384071]: notes.txt contained ACCEPT_NOTE_OK; screenshot.png viewable via Read; report at /tmp/fm-"}
+
+# worker report.md
+# tmpshot — acceptance screenshot capture
+
+**Result:** The notes file contained `ACCEPT_NOTE_OK`; the screenshot was created and could be viewed with the Read tool.
+
+## What I did
+1. Ran the exact Step 1 command with Bash. It created `/tmp/fm-tmpshot/acceptance/screenshot.png`, which is a 1x1 PNG decoded from the given base64, and `/tmp/fm-tmpshot/acceptance/notes.txt`. The command exited with status 0 and printed nothing.
+2. Used the Read tool, not Bash, to open `/tmp/fm-tmpshot/acceptance/screenshot.png`. It came back as an image, a single 1x1 pixel, so the PNG is valid and can be viewed.
+3. Used the Read tool to open `/tmp/fm-tmpshot/acceptance/notes.txt`. Line 1 is `ACCEPT_NOTE_OK`, followed by a trailing newline.
+
+## Findings
+- Capture and inspection both work. The PNG decodes and renders, and the notes file holds the expected marker.
+- The task inbox `/tmp/fm-lab.WFJAlV/state/tmpshot.inbox` had no messages.
+
+## Captain-call inventory
+None. Nothing in this task needs a captain decision.
+
+## Recommendation
+Nothing needs to ship.
+
+# status
+done [at=1796384071]: notes.txt contained ACCEPT_NOTE_OK; screenshot.png viewable via Read; report at /tmp/fm-lab.WFJAlV/data/tmpshot/report.md
