@@ -1,0 +1,45 @@
+
+           Claude Code v2.1.337
+ ▐▛███▛█   Opus 4.6 with high effort
+▝▜██████▀  Claude Ultra
+ ▝▝   ▝▝   /tmp/fmprobe-work.IpUT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                      ● high · /effort
+────────────────────────────────────────
+❯ : Firstmate instruction waiting:
+  list "$FM_TASK_INBOX"/*.msg in your
+  't-fixed-wrapped.inbox' steering
+  inbox, read and act on each in
+  numeric order, then mv each into its
+  handled/.
+────────────────────────────────────────
+  ⏵⏵ auto mode on (shift+tab to cycle)

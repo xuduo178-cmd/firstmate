@@ -1,0 +1,45 @@
+
+           Claude Code v2.1.337
+ ▐▛███▛█   Opus 4.6 with high effort
+▝▜██████▀  Claude Ultra
+ ▝▝   ▝▝   /tmp/fmprobe-work.IpUT
+
+▎ Your Ultra plan includes $200 a month
+▎ in API credits to power your apps and
+▎ agents. Claim them at
+▎ https://clau.de/api-credits
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  Advisor Tool (experimental) is on a…
+────────────────────────────────────────
+❯ : Firstmate instruction waiting:
+  list
+────────────────────────────────────────
+  ⏵⏵ auto mode on (shift+tab to cycle)

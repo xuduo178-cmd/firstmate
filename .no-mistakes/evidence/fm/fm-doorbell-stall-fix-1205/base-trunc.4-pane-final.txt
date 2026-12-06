@@ -1,0 +1,45 @@
+
+           Claude Code v2.1.337
+ ▐▛███▛█   Opus 4.6 with high effort
+▝▜██████▀  Claude Ultra
+ ▝▝   ▝▝   /tmp/fmprobe-work.IpUT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  Advisor Tool (experimental) is on a…
+────────────────────────────────────────
+❯ : Firstmate instruction waiting:
+  list
+────────────────────────────────────────
+  ⏵⏵ auto mode on (shift+tab to cycle)

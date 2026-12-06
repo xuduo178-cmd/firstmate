@@ -1,0 +1,45 @@
+
+           Claude Code v2.1.337
+ ▐▛███▛█   Opus 4.6 with high effort
+▝▜██████▀  Claude Ultra
+ ▝▝   ▝▝   /tmp/fmprobe-work.IpUT
+
+
+❯ : Firstmate instruction waiting: list
+  "$FM_TASK_INBOX"/*.msg in your
+  't-fixed-wrapped.inbox' steering
+  inbox, read and act on each in
+  numeric order, then mv each into its
+  handled/.
+
+● Listing message files in the steering
+  inbox
+  ⎿  $ ls "$FM_TASK_INBOX"/*.msg
+     2>/dev/null || echo "FM_TASK_INBOX
+     not set or no .msg files"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+✶ Undulating… (3s · thought for 1s)
+                      ● high · /effort
+────────────────────────────────────────
+❯ 
+────────────────────────────────────────
+  ⏵⏵ auto mode on · esc to interrupt …

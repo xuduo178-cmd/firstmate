@@ -1,0 +1,34 @@
+claude 2.1.337 (Claude Code)
+=== base-trunc: pane width 40
+composer state before send: pending
+fm-send rc=0 output:
+  | fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.f796gz/home-base-trunc
+  | fm-send: doorbell skipped (composer visibly holds pending text); the steer is durably recorded at /tmp/fm-lab.f796gz/home-base-trunc/state/t-base-trunc.inbox/001.msg and the watcher will re-ring
+watcher re-ring rc=1 (1 = skipped as pending)
+=== fixed-trunc: pane width 40
+composer state before send: pending
+fm-send rc=0 output:
+  | fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.f796gz/home-fixed-trunc
+watcher re-ring at 12s rc=0
+=== fixed-draft: pane width 40
+composer state before send: pending
+fm-send rc=0 output:
+  | fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.f796gz/home-fixed-draft
+  | fm-send: doorbell skipped (composer visibly holds pending text); the steer is durably recorded at /tmp/fm-lab.f796gz/home-fixed-draft/state/t-fixed-draft.inbox/001.msg and the watcher will re-ring
+watcher re-ring rc=1 (1 = skipped as pending)
+=== fixed-plaindraft: pane width 40
+composer state before send: pending
+fm-send rc=0 output:
+  | fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.f796gz/home-fixed-plaindraft
+  | fm-send: doorbell skipped (composer visibly holds pending text); the steer is durably recorded at /tmp/fm-lab.f796gz/home-fixed-plaindraft/state/t-fixed-plaindraft.inbox/001.msg and the watcher will re-ring
+watcher re-ring rc=1 (1 = skipped as pending)
+=== fixed-wrapped: pane width 40
+composer state before send: pending
+fm-send rc=0 output:
+  | fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.f796gz/home-fixed-wrapped
+=== RESULTS
+base-trunc: SKIPPED as expected; composer text left untouched; record pending
+fixed-trunc: SUBMITTED; worker acted (touch) and acked (mv to handled/) after 28s
+fixed-draft: SKIPPED as expected; composer text left untouched; record pending
+fixed-plaindraft: SKIPPED as expected; composer text left untouched; record pending
+fixed-wrapped: SUBMITTED; worker acted (touch) and acked (mv to handled/) after 9s

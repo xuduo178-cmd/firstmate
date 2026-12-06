@@ -1,0 +1,27 @@
+claude 2.1.337 (Claude Code)
+=== base-trunc: pane width 40
+composer state before send: pending
+fm-send rc=0 output:
+  | fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.9UmgRx/home-base-trunc
+  | ●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  | ●  WATCHER DOWN - SUPERVISION IS OFF
+  | ●  1 task(s) in flight, but no watcher has a fresh beacon (last beat: never, grace 300s).
+  | ●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+  | ●  This is a supervision warning only; the requested message WILL still be sent.
+  | ●  watcher supervision needs Stop-owned automatic recovery; inspect the hook registration and startup status before ending the turn.
+  | ●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  | fm-send: doorbell skipped (composer visibly holds pending text); the steer is durably recorded at /tmp/fm-lab.9UmgRx/home-base-trunc/state/t-base-trunc.inbox/001.msg and the watcher will re-ring
+=== fixed-trunc: pane width 40
+composer state before send: pending
+fm-send rc=0 output:
+  | fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.9UmgRx/home-fixed-trunc
+  | ●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  | ●  WATCHER DOWN - SUPERVISION IS OFF
+  | ●  1 task(s) in flight, but no watcher has a fresh beacon (last beat: never, grace 300s).
+  | ●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+  | ●  This is a supervision warning only; the requested message WILL still be sent.
+  | ●  watcher supervision needs Stop-owned automatic recovery; inspect the hook registration and startup status before ending the turn.
+  | ●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+=== RESULTS
+base-trunc: SKIPPED as expected; composer text left untouched; record pending
+fixed-trunc: UNEXPECTED skip=0 acted=n acked=n

@@ -1,0 +1,45 @@
+  - 工作目录 /tmp/fmprobe-work.IpUT/
+    是空的（不是 git 仓库）
+  - 没有保存的内存记录
+  - 没有正在等待的任务或指令
+
+  您能否进一步说明您需要什么？例如：
+  - 是否要列出某个系统中的待处理任务？
+  - 是否有特定的文件或项目需要我查看？
+  - 还是需要我帮您完成其他操作？
+
+✻ Churned for 14s · done 12:54 AM
+
+❯ : Firstmate instruction waiting: list
+  "$FM_TASK_INBOX"/*.msg in your
+  't-fixed-trunc.inbox' steering inbox,
+  read and act on each in numeric
+  order, then mv each into its
+  handled/.
+
+● 让我先找到收件箱目录并列出消息文件。
+
+  Listed 2 directories, ran 1 shell
+  command
+
+● 收件箱中有一条消息
+  001.msg。让我读取它。
+
+  Read 1 file
+
+● 收到指令，执行 touch 命令并将消息移至
+  handled/。
+
+● Moving processed message to handled
+  directory
+  ⎿  $ mv "$FM_TASK_INBOX/001.msg"
+     "$FM_TASK_INBOX/handled/"
+
+✢ Levitating… (16s · ↓ 700 tokens)
+  ⎿  Tip: Use /statusline to add your
+     own status line below the prompt
+
+────────────────────────────────────────
+❯ 
+────────────────────────────────────────
+  ⏵⏵ auto mode on · esc to interrupt
