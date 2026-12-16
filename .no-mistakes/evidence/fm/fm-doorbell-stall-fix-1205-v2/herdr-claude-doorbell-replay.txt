@@ -1,0 +1,208 @@
+Target 26a1f0ed069caf8688f67f4aae63b16eae3438a8
+Backend replay using the test suite Herdr stub, mode=target. No Herdr TUI or server.
+
+# old-rule
+  agent=claude native-status=idle
+  | ● older output
+  | ──────────
+  | ────────────────────────────────────────────
+  | ❯ : Firstmate instruction waiting: list
+  | ────────────────────────────────────────────
+  result=0
+  READ
+  READ
+  ENTER
+  SUBMIT: : Firstmate instruction waiting: list
+  READ
+  composer=''
+
+# wrapped
+  agent=claude native-status=idle
+  | ────────────────────────────────────────────
+  | ❯ : Firstmate instruction waiting: list 
+  |   "$FM_TASK_INBOX"/*.msg in your 
+  |   't1.inbox' steering inbox, read and act 
+  |   on each in numeric order, then mv each 
+  |   into its handled/.
+  | ────────────────────────────────────────────
+  result=0
+  READ
+  READ
+  ENTER
+  SUBMIT: : Firstmate instruction waiting: list "$FM_TASK_INBOX"/*.msg in your 't1.inbox' steering inbox, read and act on each in numeric order, then mv each into its handled/.
+  READ
+  composer=''
+
+# trailing-blank
+  agent=claude native-status=idle
+  | ────────────────────────────────────────────
+  | ❯ : Firstmate instruction waiting: list
+  | 
+  | ────────────────────────────────────────────
+  result=0
+  READ
+  READ
+  ENTER
+  SUBMIT: : Firstmate instruction waiting: list
+  READ
+  composer=''
+
+# blank-row
+  agent=claude native-status=idle
+  | ────────────────────────────────────────────
+  | ❯ : Firstmate instruction waiting: list
+  | 
+  |   "$FM_TASK_INBOX"/*.msg
+  | ────────────────────────────────────────────
+  result=1
+  READ
+  READ
+  composer=$': Firstmate instruction waiting: list\n\n"$FM_TASK_INBOX"/*.msg'
+
+# fake-indented-rule
+  agent=claude native-status=idle
+  | ────────────────────────────────────────────
+  | ❯ first line of draft
+  | 
+  |   ────────────────────────────────────────
+  |   ────
+  |   : Firstmate instruction waiting: list
+  | ────────────────────────────────────────────
+  result=2
+  READ
+  READ
+  READ
+  composer=$'first line of draft\n\n────────────────────────────────────────────\n: Firstmate instruction waiting: list'
+
+# short-prefix
+  agent=claude native-status=idle
+  | ────────────────────────────────────────────
+  | ❯ : Firstmate instruction waiting
+  | ────────────────────────────────────────────
+  result=1
+  READ
+  READ
+  composer=:\ Firstmate\ instruction\ waiting
+
+# one-rule
+  agent=claude native-status=idle
+  | ────────────────────────────────────────────
+  | ❯ : Firstmate instruction waiting: list
+  result=1
+  READ
+  READ
+  composer=:\ Firstmate\ instruction\ waiting:\ list
+
+# unequal-rules
+  agent=claude native-status=idle
+  | ───────────────────────────────────────────
+  | ❯ : Firstmate instruction waiting: list
+  | ────────────────────────────────────────────
+  result=1
+  READ
+  READ
+  composer=:\ Firstmate\ instruction\ waiting:\ list
+
+# unknown-identity
+  agent=unreadable native-status=idle
+  | ● older output
+  | ──────────
+  | ────────────────────────────────────────────
+  | ❯ : Firstmate instruction waiting: list
+  | ────────────────────────────────────────────
+  result=1
+  READ
+  READ
+  composer=:\ Firstmate\ instruction\ waiting:\ list
+
+# non-claude
+  agent=pi native-status=idle
+  | ● older output
+  | ──────────
+  | ────────────────────────────────────────────
+  | ❯ : Firstmate instruction waiting: list
+  | ────────────────────────────────────────────
+  result=1
+  READ
+  READ
+  composer=:\ Firstmate\ instruction\ waiting:\ list
+
+# native-busy
+  agent=claude native-status=working
+  | ● older output
+  | ──────────
+  | ────────────────────────────────────────────
+  | ❯ : Firstmate instruction waiting: list
+  | ────────────────────────────────────────────
+  result=1
+  READ
+  READ
+  composer=:\ Firstmate\ instruction\ waiting:\ list
+
+# lost-enter
+  agent=claude native-status=idle
+  | ● older output
+  | ──────────
+  | ────────────────────────────────────────────
+  | ❯ : Firstmate instruction waiting: list
+  | ────────────────────────────────────────────
+  result=0
+  READ
+  READ
+  ENTER
+  READ
+  ENTER
+  SUBMIT: : Firstmate instruction waiting: list
+  composer=''
+
+# lost-enter-with-new-draft
+  agent=claude native-status=idle
+  | ● older output
+  | ──────────
+  | ────────────────────────────────────────────
+  | ❯ : Firstmate instruction waiting: list
+  | ────────────────────────────────────────────
+  result=0
+  READ
+  READ
+  ENTER
+  READ
+  composer=replacement\ draft
+
+
+# Pre-fix comparison
+Control revision 5353b20852b448307c604ed464ffe893329e16cc
+Backend replay using the test suite Herdr stub, mode=base. No Herdr TUI or server.
+
+# old-rule-before-change
+  agent=claude native-status=idle
+  | ● older output
+  | ──────────
+  | ────────────────────────────────────────────
+  | ❯ : Firstmate instruction waiting: list
+  | ────────────────────────────────────────────
+  result=1
+  READ
+  READ
+  composer=:\ Firstmate\ instruction\ waiting:\ list
+
+Control revision e2643b6260b1b3b9c047ba3d2810f227c07bb472
+Backend replay using the test suite Herdr stub, mode=parent. No Herdr TUI or server.
+
+# blank-row-before-fix
+  agent=claude native-status=idle
+  | ────────────────────────────────────────────
+  | ❯ : Firstmate instruction waiting: list
+  | 
+  |   "$FM_TASK_INBOX"/*.msg
+  | ────────────────────────────────────────────
+  result=0
+  READ
+  READ
+  ENTER
+  SUBMIT: : Firstmate instruction waiting: list
+  
+  "$FM_TASK_INBOX"/*.msg
+  READ
+  composer=''
+

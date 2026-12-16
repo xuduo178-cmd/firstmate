@@ -1,0 +1,30 @@
+Firstmate 26a1f0ed069caf8688f67f4aae63b16eae3438a8
+Real Firstmate and tmux against Codex v0.178.0-alpha.5 in an 82x26 private pane.
+The local unauthenticated HTTP endpoint records canonical Codex turns and deliberately returns HTTP 400.
+The HTTP evidence covers terminal submission. Worker action and acknowledgement are outside this check.
+
+# Fresh fm-send to empty Codex composer
+fm-send exit=0, record=001.msg, body=doorbell-live fresh durable record
+send-keys -t primary:worker -l :\ Firstmate\ instruction\ waiting:\ list\ \"\$FM_TASK_INBOX\"/\*.msg\ in\ your\ \'trial.inbox\'\ steering\ inbox\,\ read\ and\ act\ on\ each\ in\ numeric\ order\,\ then\ mv\ each\ into\ its\ handled/. 
+send-keys -t primary:worker Enter 
+Codex POST count: 1; composer=empty
+
+# Re-ring a fully wrapped existing doorbell
+same inbox record, command=fm_task_inbox_ring, exit=0
+send-keys -t primary:worker Enter 
+Codex POST count delta: 1; composer=empty
+
+# Protect a doorbell-like draft on tmux
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+fm-send: doorbell skipped (composer visibly holds pending text); the steer is durably recorded at <lab-home>/state/trial.inbox/002.msg and the watcher will re-ring
+composer capture byte-for-byte identical; no tmux writes or Codex requests; durable record=002.msg
+Captured turn 1: POST /v1/responses, latest user text = : Firstmate instruction waiting: list "$FM_TASK_INBOX"/*.msg in your 'trial.inbox' steering inbox, read and act on each in numeric order, then mv each into its handled/.
+Captured turn 2: POST /v1/responses, latest user text = : Firstmate instruction waiting: list "$FM_TASK_INBOX"/*.msg in your 'trial.inbox' steering inbox, read and act on each in numeric order, then mv each into its handled/.
+
+# Real watcher checkpoint re-rings the secondmate inbox
+checkpoint: no actionable wake within 8s
+[2026-12-16T01:49:51-0800] steer-inbox delivery attempt: trial 001.msg result=0
+checkpoint exit=124; tracked ring for record/count: 001.msg	1
+tmux mutations while watcher ran:
+send-keys -t primary:fm-trial Enter 
+Codex delivered one additional /v1/responses turn containing the canonical doorbell.

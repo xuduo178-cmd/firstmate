@@ -1,0 +1,203 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Firstmate doorbell terminal captures</title>
+<style>
+body { background: #f6f7f9; color: #1a273a; font: 16px system-ui, sans-serif; margin: 2rem auto; max-width: 108rem; padding: 0 1.25rem; }
+h1 { margin-bottom: .4rem; } p { margin-top: .3rem; }
+section { margin: 2rem 0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,41rem),1fr)); gap: 1rem; }
+figure { min-width: 0; margin: 0; } figcaption { font-weight: 650; }
+pre { box-sizing: border-box; min-height: 27em; overflow: auto; border-radius: .45rem; padding: .9rem; background: #101a27; color: #e3edf9; font: 13px/1.25 ui-monospace, monospace; }
+.bold { font-weight: bold; } .dim { color: #adbcd2; }
+</style><body><h1>Firstmate doorbell terminal captures</h1>
+<p>Codex v0.178.0-alpha.5 in a private 82×26 tmux pane. The disposable localhost endpoint captures each submitted turn and intentionally responds with HTTP 400. Worktree paths are redacted.</p>
+<section><h2>Send to an empty composer</h2><p>The new instruction stayed in the inbox. Codex submitted the generated doorbell.</p><div class="grid">
+<figure><figcaption>Before</figcaption><pre><span class="">  &gt;_ </span><span class="bold">OpenAI Codex</span><span class="dim"> (v0.178.0-alpha.5)</span><span class="">
+     </span><span class="dim">&lt;test worktree&gt;</span><span class="">
+
+  </span><span class="bold">Tip:</span><span class=""> Maximize usage with GPT-6.1 Sol. Try it on complex work for near-Astra
+  performance at a lower cost.
+
+
+</span><span class="bold">›</span><span class=""> </span><span class="dim">Ask Codex to do anything</span><span class="">
+
+  gpt-5.4 low · &lt;test worktree&gt;
+  </span><span class="bold">←</span><span class=""> for agents · </span><span class="bold">?</span><span class=""> for shortcuts                         ⚠ 1 warning · </span><span class="bold">f2</span> to view</pre></figure>
+<figure><figcaption>After</figcaption><pre><span class="">  &gt;_ </span><span class="bold">OpenAI Codex</span><span class="dim"> (v0.178.0-alpha.5)</span><span class="">
+     </span><span class="dim">&lt;test worktree&gt;</span><span class="">
+
+  </span><span class="bold">Tip:</span><span class=""> Maximize usage with GPT-6.1 Sol. Try it on complex work for near-Astra
+  performance at a lower cost.
+
+
+</span><span class="bold dim">› </span><span class="">: Firstmate instruction waiting: list &quot;$FM_TASK_INBOX&quot;/*.msg in your
+  &#x27;trial.inbox&#x27; steering inbox, read and act on each in numeric order, then mv
+  each into its handled/.
+
+
+■ {&quot;error&quot;:{&quot;message&quot;:&quot;Disposable test endpoint captured the submitted
+text&quot;,&quot;type&quot;:&quot;invalid_request_error&quot;}}
+
+
+</span><span class="bold">›</span><span class=""> </span><span class="dim">Ask Codex to do anything</span><span class="">
+
+  gpt-5.4 low · &lt;test worktree&gt;
+  </span><span class="bold">←</span><span class=""> for agents · </span><span class="bold">?</span><span class=""> for shortcuts                        ⚠ 2 warnings · </span><span class="bold">f2</span> to view</pre></figure>
+</div></section>
+<section><h2>Re-ring a wrapped doorbell</h2><p>The ring sent one Enter and no text. Codex submitted the existing doorbell.</p><div class="grid">
+<figure><figcaption>Before</figcaption><pre><span class="">  &gt;_ </span><span class="bold">OpenAI Codex</span><span class="dim"> (v0.178.0-alpha.5)</span><span class="">
+     </span><span class="dim">&lt;test worktree&gt;</span><span class="">
+
+  </span><span class="bold">Tip:</span><span class=""> Maximize usage with GPT-6.1 Sol. Try it on complex work for near-Astra
+  performance at a lower cost.
+
+
+</span><span class="bold dim">› </span><span class="">: Firstmate instruction waiting: list &quot;$FM_TASK_INBOX&quot;/*.msg in your
+  &#x27;trial.inbox&#x27; steering inbox, read and act on each in numeric order, then mv
+  each into its handled/.
+
+
+■ {&quot;error&quot;:{&quot;message&quot;:&quot;Disposable test endpoint captured the submitted
+text&quot;,&quot;type&quot;:&quot;invalid_request_error&quot;}}
+
+
+</span><span class="bold">›</span><span class=""> : Firstmate instruction waiting: list &quot;$FM_TASK_INBOX&quot;/*.msg in your
+  &#x27;trial.inbox&#x27; steering inbox, read and act on each in numeric order, then mv
+  each into its handled/.
+
+  gpt-5.4 low · &lt;test worktree&gt;
+                                                        ⚠ 2 warnings · </span><span class="bold">f2</span> to view</pre></figure>
+<figure><figcaption>After</figcaption><pre><span class="">  </span><span class="bold">Tip:</span><span class=""> Maximize usage with GPT-6.1 Sol. Try it on complex work for near-Astra
+  performance at a lower cost.
+
+
+</span><span class="bold dim">› </span><span class="">: Firstmate instruction waiting: list &quot;$FM_TASK_INBOX&quot;/*.msg in your
+  &#x27;trial.inbox&#x27; steering inbox, read and act on each in numeric order, then mv
+  each into its handled/.
+
+
+■ {&quot;error&quot;:{&quot;message&quot;:&quot;Disposable test endpoint captured the submitted
+text&quot;,&quot;type&quot;:&quot;invalid_request_error&quot;}}
+
+
+</span><span class="bold dim">› </span><span class="">: Firstmate instruction waiting: list &quot;$FM_TASK_INBOX&quot;/*.msg in your
+  &#x27;trial.inbox&#x27; steering inbox, read and act on each in numeric order, then mv
+  each into its handled/.
+
+
+■ {&quot;error&quot;:{&quot;message&quot;:&quot;Disposable test endpoint captured the submitted
+text&quot;,&quot;type&quot;:&quot;invalid_request_error&quot;}}
+
+
+</span><span class="bold">›</span><span class=""> </span><span class="dim">Ask Codex to do anything</span><span class="">
+
+  gpt-5.4 low · &lt;test worktree&gt;
+  </span><span class="bold">←</span><span class=""> for agents · </span><span class="bold">?</span><span class=""> for shortcuts                        ⚠ 2 warnings · </span><span class="bold">f2</span> to view</pre></figure>
+</div></section>
+<section><h2>Send while a draft is pending</h2><p>The new instruction stayed in the inbox. The composer capture was byte-for-byte identical.</p><div class="grid">
+<figure><figcaption>Before</figcaption><pre><span class="">  </span><span class="bold">Tip:</span><span class=""> Maximize usage with GPT-6.1 Sol. Try it on complex work for near-Astra
+  performance at a lower cost.
+
+
+</span><span class="bold dim">› </span><span class="">: Firstmate instruction waiting: list &quot;$FM_TASK_INBOX&quot;/*.msg in your
+  &#x27;trial.inbox&#x27; steering inbox, read and act on each in numeric order, then mv
+  each into its handled/.
+
+
+■ {&quot;error&quot;:{&quot;message&quot;:&quot;Disposable test endpoint captured the submitted
+text&quot;,&quot;type&quot;:&quot;invalid_request_error&quot;}}
+
+
+</span><span class="bold dim">› </span><span class="">: Firstmate instruction waiting: list &quot;$FM_TASK_INBOX&quot;/*.msg in your
+  &#x27;trial.inbox&#x27; steering inbox, read and act on each in numeric order, then mv
+  each into its handled/.
+
+
+■ {&quot;error&quot;:{&quot;message&quot;:&quot;Disposable test endpoint captured the submitted
+text&quot;,&quot;type&quot;:&quot;invalid_request_error&quot;}}
+
+
+</span><span class="bold">›</span><span class=""> : Firstmate instruction waiting: list
+
+  gpt-5.4 low · &lt;test worktree&gt;
+                                                        ⚠ 2 warnings · </span><span class="bold">f2</span> to view</pre></figure>
+<figure><figcaption>After</figcaption><pre><span class="">  </span><span class="bold">Tip:</span><span class=""> Maximize usage with GPT-6.1 Sol. Try it on complex work for near-Astra
+  performance at a lower cost.
+
+
+</span><span class="bold dim">› </span><span class="">: Firstmate instruction waiting: list &quot;$FM_TASK_INBOX&quot;/*.msg in your
+  &#x27;trial.inbox&#x27; steering inbox, read and act on each in numeric order, then mv
+  each into its handled/.
+
+
+■ {&quot;error&quot;:{&quot;message&quot;:&quot;Disposable test endpoint captured the submitted
+text&quot;,&quot;type&quot;:&quot;invalid_request_error&quot;}}
+
+
+</span><span class="bold dim">› </span><span class="">: Firstmate instruction waiting: list &quot;$FM_TASK_INBOX&quot;/*.msg in your
+  &#x27;trial.inbox&#x27; steering inbox, read and act on each in numeric order, then mv
+  each into its handled/.
+
+
+■ {&quot;error&quot;:{&quot;message&quot;:&quot;Disposable test endpoint captured the submitted
+text&quot;,&quot;type&quot;:&quot;invalid_request_error&quot;}}
+
+
+</span><span class="bold">›</span><span class=""> : Firstmate instruction waiting: list
+
+  gpt-5.4 low · &lt;test worktree&gt;
+                                                        ⚠ 2 warnings · </span><span class="bold">f2</span> to view</pre></figure>
+</div></section>
+<section><h2>Re-ring via the watcher</h2><p>The watcher recorded one attempt, pressed Enter once and left the checkpoint quiet.</p><div class="grid">
+<figure><figcaption>Before</figcaption><pre><span class="bold dim">› </span><span class="">: Firstmate instruction waiting: list &quot;$FM_TASK_INBOX&quot;/*.msg in your
+  &#x27;trial.inbox&#x27; steering inbox, read and act on each in numeric order, then mv
+  each into its handled/.
+
+
+■ {&quot;error&quot;:{&quot;message&quot;:&quot;Disposable test endpoint captured the submitted
+text&quot;,&quot;type&quot;:&quot;invalid_request_error&quot;}}
+
+
+</span><span class="bold dim">› </span><span class="">: Firstmate instruction waiting: list &quot;$FM_TASK_INBOX&quot;/*.msg in your
+  &#x27;trial.inbox&#x27; steering inbox, read and act on each in numeric order, then mv
+  each into its handled/.
+
+
+■ {&quot;error&quot;:{&quot;message&quot;:&quot;Disposable test endpoint captured the submitted
+text&quot;,&quot;type&quot;:&quot;invalid_request_error&quot;}}
+
+
+</span><span class="bold">›</span><span class=""> : Firstmate instruction waiting: list &quot;$FM_TASK_INBOX&quot;/*.msg in your
+  &#x27;trial.inbox&#x27; steering inbox, read and act on each in numeric order, then mv
+  each into its handled/.
+
+  gpt-5.4 low · &lt;test worktree&gt;
+                                                        ⚠ 2 warnings · </span><span class="bold">f2</span> to view</pre></figure>
+<figure><figcaption>After</figcaption><pre><span class="">■ {&quot;error&quot;:{&quot;message&quot;:&quot;Disposable test endpoint captured the submitted
+text&quot;,&quot;type&quot;:&quot;invalid_request_error&quot;}}
+
+
+</span><span class="bold dim">› </span><span class="">: Firstmate instruction waiting: list &quot;$FM_TASK_INBOX&quot;/*.msg in your
+  &#x27;trial.inbox&#x27; steering inbox, read and act on each in numeric order, then mv
+  each into its handled/.
+
+
+■ {&quot;error&quot;:{&quot;message&quot;:&quot;Disposable test endpoint captured the submitted
+text&quot;,&quot;type&quot;:&quot;invalid_request_error&quot;}}
+
+
+</span><span class="bold dim">› </span><span class="">: Firstmate instruction waiting: list &quot;$FM_TASK_INBOX&quot;/*.msg in your
+  &#x27;trial.inbox&#x27; steering inbox, read and act on each in numeric order, then mv
+  each into its handled/.
+
+
+■ {&quot;error&quot;:{&quot;message&quot;:&quot;Disposable test endpoint captured the submitted
+text&quot;,&quot;type&quot;:&quot;invalid_request_error&quot;}}
+
+
+</span><span class="bold">›</span><span class=""> </span><span class="dim">Ask Codex to do anything</span><span class="">
+
+  gpt-5.4 low · &lt;test worktree&gt;
+  </span><span class="bold">←</span><span class=""> for agents · </span><span class="bold">?</span><span class=""> for shortcuts                        ⚠ 2 warnings · </span><span class="bold">f2</span> to view</pre></figure>
+</div></section>
+</body></html>
