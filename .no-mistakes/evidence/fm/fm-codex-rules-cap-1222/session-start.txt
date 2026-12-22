@@ -1,0 +1,3 @@
+ok - a Codex primary is told which part of AGENTS.md its instruction limit dropped
+ok - the real Codex SessionStart hook chain renders the Codex supervision protocol
+done

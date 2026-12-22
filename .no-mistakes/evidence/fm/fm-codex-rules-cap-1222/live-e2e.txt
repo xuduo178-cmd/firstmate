@@ -1,0 +1,5 @@
+ok - codex codex-cli 0.166.0: real picker classifies as unknown (Codex hook review picker)
+ok - codex codex-cli 0.166.0: real browser classifies as unknown (Codex hook browser)
+ok - codex codex-cli 0.166.0: real event classifies as unknown (Codex hook browser)
+ok - codex codex-cli 0.166.0 loads all of AGENTS.md from a firstmate launch and reports its configured limit
+ok - codex codex-cli 0.166.0: the SessionStart hook digest detects the installed Codex and renders its protocol
