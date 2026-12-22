@@ -1,0 +1,3 @@
+fm-codex-turn-state.test.sh: all ok (tail shown earlier)
+relaunch subset: ok - switching away from codex retires its session binding
+fm-busy-adapter-wiring 'stall gate' failure reproduces on base ed7ea46a (pre-existing)

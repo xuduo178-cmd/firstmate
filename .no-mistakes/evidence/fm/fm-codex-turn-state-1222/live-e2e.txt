@@ -1,0 +1,2 @@
+ok - codex-cli 0.166.0, embedded: working, completed, interrupted, failed, and exited are told apart
+ok - codex-cli 0.166.0, default launch in the same directory: working, completed, interrupted, failed, and exited are told apart
